@@ -1,0 +1,12 @@
+# Frontend dev workflow
+
+Typical loop when changing UI across the three-repo Deepe stack:
+
+1. `cd backend && docker compose up -d` — Postgres, Redis, Mongo, API.
+2. `cd Python-backend && uvicorn app.main:app --reload --port 4100` (when testing index/decode).
+3. `cd Frontend && npm run dev` — portals on port **5173**.
+4. Log in on **client.localhost** or **admin.localhost** (see [LOCAL_PORTS.md](./LOCAL_PORTS.md)).
+
+After API contract changes, grep Frontend for the route or store name and update `src/lib/api.js` callers. Keep [PROJECT_AND_SCOPE.md](./PROJECT_AND_SCOPE.md) in sync when scope shifts.
+
+*Last updated: 2026-11-29*
