@@ -5,6 +5,7 @@ React + Vite UI for **Deepe**: multi-hostname portals (**home**, **client**, **a
 **Project scope and three-repo layout:** [docs/PROJECT_AND_SCOPE.md](docs/PROJECT_AND_SCOPE.md)  
 **Local dev issues:** [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)  
 **Local ports:** [docs/LOCAL_PORTS.md](docs/LOCAL_PORTS.md)  
+**Dev workflow:** [docs/DEV_WORKFLOW.md](docs/DEV_WORKFLOW.md)  
 **GitHub integration branch:** `main` (commits here count on your contribution graph).
 
 ## Local dev
