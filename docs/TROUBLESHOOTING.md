@@ -38,6 +38,12 @@ Routes use `React.lazy`. A failed dynamic import usually means a stale Vite HMR 
 
 If login succeeds but returns to the form, complete **Settings → Security → Two-factor** or use the pending login code screen. Clear `localStorage` auth keys only as a last resort (`deepe.auth.token`).
 
+## Monaco / code editor blank
+
+1. Monaco is loaded from `src/lib/monaco.js` on boot—wait for first paint before opening Deep explorer tabs.
+2. If workers fail in dev, allow `blob:` and worker URLs in any strict CSP you add locally.
+3. Run `npm run build` once to confirm production chunk paths; dev-only HMR glitches clear after restart.
+
 ## Explorer / index stuck on “pending”
 
 Full index flows need **Redis**, **Postgres**, and the **Python worker** (4100). Without Python, Node may enqueue jobs but never receive `GraphSnapshot` payloads—check Node logs and `Python-backend/docs/TROUBLESHOOTING.md`.
@@ -48,4 +54,4 @@ Full index flows need **Redis**, **Postgres**, and the **Python worker** (4100).
 - `backend/docs/TROUBLESHOOTING.md` — API and Docker
 - `Python-backend/docs/TROUBLESHOOTING.md` — internal worker
 
-*Last updated: 2026-11-28*
+*Last updated: 2026-11-29*
