@@ -12,4 +12,6 @@
 
 Keep `.env` in Frontend, `backend`, and `Python-backend` aligned on these values.
 
-*Last updated: 2026-11-28*
+**Admin API surface:** browser calls still hit Node **4000**; admin UI is only on **admin.localhost:5173** in dev.
+
+*Last updated: 2026-11-29*
