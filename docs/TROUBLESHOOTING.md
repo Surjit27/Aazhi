@@ -48,10 +48,14 @@ If login succeeds but returns to the form, complete **Settings → Security → 
 
 Full index flows need **Redis**, **Postgres**, and the **Python worker** (4100). Without Python, Node may enqueue jobs but never receive `GraphSnapshot` payloads—check Node logs and `Python-backend/docs/TROUBLESHOOTING.md`.
 
+## `npm run build` fails on memory
+
+Large Monaco chunks need Node **≥ 18** and default heap. Try `NODE_OPTIONS=--max-old-space-size=4096 npm run build` before debugging source errors.
+
 ## Related docs
 
 - [PROJECT_AND_SCOPE.md](./PROJECT_AND_SCOPE.md) — what this repo owns
 - `backend/docs/TROUBLESHOOTING.md` — API and Docker
 - `Python-backend/docs/TROUBLESHOOTING.md` — internal worker
 
-*Last updated: 2026-11-29*
+*Last updated: 2026-11-30*
