@@ -7,6 +7,8 @@ Typical loop when changing UI across the three-repo Deepe stack:
 3. `cd Frontend && npm run dev` — portals on port **5173**.
 4. Log in on **client.localhost** or **admin.localhost** (see [LOCAL_PORTS.md](./LOCAL_PORTS.md)).
 
+Before opening a PR: `npm run build` and spot-check **client**, **admin**, and **home** hostnames.
+
 After API contract changes, grep Frontend for the route or store name and update `src/lib/api.js` callers. Keep [PROJECT_AND_SCOPE.md](./PROJECT_AND_SCOPE.md) in sync when scope shifts.
 
-*Last updated: 2026-11-29*
+*Last updated: 2026-11-30*
