@@ -7,6 +7,7 @@ React + Vite UI for **Deepe**: multi-hostname portals (**home**, **client**, **a
 **Local ports:** [docs/LOCAL_PORTS.md](docs/LOCAL_PORTS.md)  
 **Dev workflow:** [docs/DEV_WORKFLOW.md](docs/DEV_WORKFLOW.md)  
 **Smoke checklist:** [docs/SMOKE_CHECKLIST.md](docs/SMOKE_CHECKLIST.md)  
+**Git identity:** [docs/GIT_IDENTITY.md](docs/GIT_IDENTITY.md)  
 **GitHub integration branch:** `main` (commits here count on your contribution graph).
 
 ## Local dev
