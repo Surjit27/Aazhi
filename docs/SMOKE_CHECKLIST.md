@@ -5,8 +5,9 @@ Quick manual pass after risky UI changes:
 - [ ] **home.localhost:5173** — marketing loads, sign-in form posts
 - [ ] **client.localhost:5173** — dashboard, explorer shell, feature-flagged nav
 - [ ] **admin.localhost:5173** — settings layout, history tables paginate
+- [ ] Admin **Settings → Email / API** detail drawers open without 404
 - [ ] Logout clears session; hard refresh stays signed out
 
 **Integration:** doc fixes merge to `main` (direct push or PR); default branch must stay `main` for contribution graph credit.
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-01*
