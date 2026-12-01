@@ -1,5 +1,7 @@
 # Frontend dev workflow
 
+Start the day with `git pull origin main` in **Frontend**, **backend**, and **Python-backend**—the three repos do not share one git root.
+
 Typical loop when changing UI across the three-repo Deepe stack:
 
 1. `cd backend && docker compose up -d` — Postgres, Redis, Mongo, API.
@@ -11,4 +13,4 @@ Before opening a PR: `npm run build` and spot-check **client**, **admin**, and *
 
 After API contract changes, grep Frontend for the route or store name and update `src/lib/api.js` callers. Keep [PROJECT_AND_SCOPE.md](./PROJECT_AND_SCOPE.md) in sync when scope shifts.
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-01*
