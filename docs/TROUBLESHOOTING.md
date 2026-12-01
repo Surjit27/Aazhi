@@ -52,10 +52,16 @@ Full index flows need **Redis**, **Postgres**, and the **Python worker** (4100).
 
 Large Monaco chunks need Node **≥ 18** and default heap. Try `NODE_OPTIONS=--max-old-space-size=4096 npm run build` before debugging source errors.
 
+## React Flow / xyflow layout broken
+
+1. Confirm `@xyflow/react/dist/style.css` is imported in `main.jsx`.
+2. Parent containers need explicit height—Flow tabs inside flex layouts may collapse to zero until you set `min-height`.
+3. After upgrades, delete `node_modules/.vite` and restart dev.
+
 ## Related docs
 
 - [PROJECT_AND_SCOPE.md](./PROJECT_AND_SCOPE.md) — what this repo owns
 - `backend/docs/TROUBLESHOOTING.md` — API and Docker
 - `Python-backend/docs/TROUBLESHOOTING.md` — internal worker
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-01*
