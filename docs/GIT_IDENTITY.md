@@ -9,4 +9,6 @@ git config user.email "128356922+Surjit27@users.noreply.github.com"
 
 Verify: `git log -1 --format='%ae'`. Switch GitHub CLI with `gh auth switch --user Surjit27` before push.
 
+Doc batches may land via **`gh pr merge`** or direct push—both target **`main`**.
+
 *Last updated: 2026-12-01*
