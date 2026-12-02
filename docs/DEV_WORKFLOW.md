@@ -13,4 +13,6 @@ Before opening a PR: `npm run build` and spot-check **client**, **admin**, and *
 
 After API contract changes, grep Frontend for the route or store name and update `src/lib/api.js` callers. Keep [PROJECT_AND_SCOPE.md](./PROJECT_AND_SCOPE.md) in sync when scope shifts.
 
-*Last updated: 2026-12-01*
+5. After push: confirm GitHub default branch is **`main`** on [Surjit27/Aazhi](https://github.com/Surjit27/Aazhi) so contributions count.
+
+*Last updated: 2026-12-02*
