@@ -10,4 +10,6 @@ Quick manual pass after risky UI changes:
 
 **Integration:** doc fixes merge to `main` (direct push or PR); default branch must stay `main` for contribution graph credit.
 
-*Last updated: 2026-12-01*
+- [ ] Client **history** tables sort/paginate without console errors
+
+*Last updated: 2026-12-02*
