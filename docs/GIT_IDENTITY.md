@@ -11,4 +11,6 @@ Verify: `git log -1 --format='%ae'`. Switch GitHub CLI with `gh auth switch --us
 
 Doc batches may land via **`gh pr merge`** or direct push—both target **`main`**.
 
-*Last updated: 2026-12-01*
+Before push: `gh auth status` — active account should be **Surjit27**, not office login.
+
+*Last updated: 2026-12-02*
