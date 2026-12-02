@@ -68,4 +68,8 @@ Admin APIs reject client-only fields when the surface header is wrong. Check `sr
 - `backend/docs/TROUBLESHOOTING.md` — API and Docker
 - `Python-backend/docs/TROUBLESHOOTING.md` — internal worker
 
-*Last updated: 2026-12-02*
+## Stale API URL after `.env` change
+
+Restart Vite after changing `VITE_API_URL`—import.meta.env is fixed at dev server start.
+
+*Last updated: 2026-12-03*
