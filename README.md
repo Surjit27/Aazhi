@@ -9,6 +9,7 @@ React + Vite UI for **Deepe**: multi-hostname portals (**home**, **client**, **a
 **Smoke checklist:** [docs/SMOKE_CHECKLIST.md](docs/SMOKE_CHECKLIST.md)  
 **Git identity:** [docs/GIT_IDENTITY.md](docs/GIT_IDENTITY.md)  
 **API surfaces:** [docs/API_SURFACES.md](docs/API_SURFACES.md)  
+**Error handling:** [docs/ERROR_HANDLING.md](docs/ERROR_HANDLING.md)  
 **GitHub integration branch:** `main` (commits here count on your contribution graph).
 
 ## Local dev
