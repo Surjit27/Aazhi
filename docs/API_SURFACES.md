@@ -8,4 +8,6 @@
 
 Misconfigured surface headers often show up as **403** or empty lists—not CORS failures.
 
-*Last updated: 2026-12-02*
+Home portal routes should not send client/admin surface headers unless calling a shared auth endpoint.
+
+*Last updated: 2026-12-03*
