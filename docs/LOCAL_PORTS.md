@@ -16,4 +16,6 @@ Keep `.env` in Frontend, `backend`, and `Python-backend` aligned on these values
 
 Local dev uses **HTTP** hostnames. TLS termination belongs in production ingress—not Vite.
 
-*Last updated: 2026-12-01*
+Use one terminal tab per long-running service (Compose, uvicorn, Vite) so logs stay readable.
+
+*Last updated: 2026-12-02*
