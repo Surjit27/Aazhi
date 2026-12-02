@@ -58,10 +58,14 @@ Large Monaco chunks need Node **≥ 18** and default heap. Try `NODE_OPTIONS=--m
 2. Parent containers need explicit height—Flow tabs inside flex layouts may collapse to zero until you set `min-height`.
 3. After upgrades, delete `node_modules/.vite` and restart dev.
 
+## `X-App-Surface` / wrong portal data
+
+Admin APIs reject client-only fields when the surface header is wrong. Check `src/lib/api.js` for surface constants on each portal bootstrap.
+
 ## Related docs
 
 - [PROJECT_AND_SCOPE.md](./PROJECT_AND_SCOPE.md) — what this repo owns
 - `backend/docs/TROUBLESHOOTING.md` — API and Docker
 - `Python-backend/docs/TROUBLESHOOTING.md` — internal worker
 
-*Last updated: 2026-12-01*
+*Last updated: 2026-12-02*
