@@ -114,6 +114,7 @@ Start the Node API first (`backend/docker compose up` or `npm run dev` in `backe
 | **Smoke checklist** | [SMOKE_CHECKLIST.md](./SMOKE_CHECKLIST.md) |
 | **Git identity** | [GIT_IDENTITY.md](./GIT_IDENTITY.md) |
 | **API surfaces** | [API_SURFACES.md](./API_SURFACES.md) |
+| **Error handling** | [ERROR_HANDLING.md](./ERROR_HANDLING.md) |
 
 When system scope changes, update the matching sections in **all three** `PROJECT_AND_SCOPE.md` copies and bump the *Last updated* line below.
 
@@ -131,4 +132,4 @@ This does **not** modify global Git configuration.
 
 ---
 
-*Last updated: 2026-12-02 — keep in sync with sibling copies in `backend/docs/` and `Python-backend/docs/` when system scope changes.*
+*Last updated: 2026-12-03 — keep in sync with sibling copies in `backend/docs/` and `Python-backend/docs/` when system scope changes.*
