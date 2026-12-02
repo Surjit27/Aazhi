@@ -12,4 +12,6 @@ Quick manual pass after risky UI changes:
 
 - [ ] Client **history** tables sort/paginate without console errors
 
-*Last updated: 2026-12-02*
+- [ ] **home.localhost** — sign-up validation messages render (not blank screen)
+
+*Last updated: 2026-12-03*
