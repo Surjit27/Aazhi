@@ -72,4 +72,8 @@ Admin APIs reject client-only fields when the surface header is wrong. Check `sr
 
 Restart Vite after changing `VITE_API_URL`—import.meta.env is fixed at dev server start.
 
-*Last updated: 2026-12-03*
+## Zustand state looks stale across portals
+
+Each hostname is a separate SPA instance—do not expect shared store between client and admin tabs.
+
+*Last updated: 2026-12-04*
