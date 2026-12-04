@@ -10,6 +10,7 @@ React + Vite UI for **Deepe**: multi-hostname portals (**home**, **client**, **a
 **Git identity:** [docs/GIT_IDENTITY.md](docs/GIT_IDENTITY.md)  
 **API surfaces:** [docs/API_SURFACES.md](docs/API_SURFACES.md)  
 **Error handling:** [docs/ERROR_HANDLING.md](docs/ERROR_HANDLING.md)  
+**Feature flags:** [docs/FEATURE_FLAGS.md](docs/FEATURE_FLAGS.md)  
 **GitHub integration branch:** `main` (commits here count on your contribution graph).
 
 ## Local dev
