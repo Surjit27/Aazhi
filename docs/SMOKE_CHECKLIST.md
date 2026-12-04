@@ -14,4 +14,4 @@ Quick manual pass after risky UI changes:
 
 - [ ] **home.localhost** — sign-up validation messages render (not blank screen)
 
-*Last updated: 2026-12-03*
+*Last updated: 2026-12-04*
