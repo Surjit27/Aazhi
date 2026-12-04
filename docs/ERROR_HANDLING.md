@@ -6,4 +6,6 @@
 
 Reload after API deploy so lazy chunks and env-backed URLs stay current.
 
-*Last updated: 2026-12-03*
+Show **actionable** copy on 403 (wrong portal or role) vs 401 (session expired).
+
+*Last updated: 2026-12-04*
