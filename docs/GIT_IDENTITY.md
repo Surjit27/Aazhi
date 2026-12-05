@@ -13,4 +13,6 @@ Doc batches may land via **`gh pr merge`** or direct push—both target **`main`
 
 Before push: `gh auth status` — active account should be **Surjit27**, not office login.
 
-*Last updated: 2026-12-02*
+After `gh auth switch`, run `gh auth setup-git` so HTTPS push uses the same account.
+
+*Last updated: 2026-12-05*
