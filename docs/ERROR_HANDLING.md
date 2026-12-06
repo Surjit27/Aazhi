@@ -8,4 +8,6 @@ Reload after API deploy so lazy chunks and env-backed URLs stay current.
 
 Show **actionable** copy on 403 (wrong portal or role) vs 401 (session expired).
 
-*Last updated: 2026-12-04*
+Map **twoFactorRequired** login responses to the dedicated verify screen, not a generic toast.
+
+*Last updated: 2026-12-06*
