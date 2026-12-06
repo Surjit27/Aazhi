@@ -4,4 +4,6 @@ Surfaced in **Settings → Personal** for admins. Backed by Node `personalSettin
 
 Changes apply to the signed-in admin only—not tenant-wide client config.
 
-*Last updated: 2026-12-05*
+PATCH responses should drive form state—avoid caching stale settings in localStorage.
+
+*Last updated: 2026-12-06*
