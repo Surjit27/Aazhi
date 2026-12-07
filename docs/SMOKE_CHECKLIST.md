@@ -14,4 +14,6 @@ Quick manual pass after risky UI changes:
 
 - [ ] **home.localhost** — sign-up validation messages render (not blank screen)
 
-*Last updated: 2026-12-04*
+- [ ] Admin **Settings → API** provider list loads
+
+*Last updated: 2026-12-07*
