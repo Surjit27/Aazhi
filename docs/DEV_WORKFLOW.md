@@ -15,4 +15,4 @@ After API contract changes, grep Frontend for the route or store name and update
 
 5. After push: confirm GitHub default branch is **`main`** on [Surjit27/Aazhi](https://github.com/Surjit27/Aazhi) so contributions count.
 
-*Last updated: 2026-12-03*
+*Last updated: 2026-12-07*
