@@ -14,6 +14,7 @@ React + Vite UI for **Deepe**: multi-hostname portals (**home**, **client**, **a
 **Personal settings:** [docs/PERSONAL_SETTINGS.md](docs/PERSONAL_SETTINGS.md)  
 **Two-factor auth:** [docs/TWO_FACTOR.md](docs/TWO_FACTOR.md)  
 **Admin settings:** [docs/ADMIN_SETTINGS.md](docs/ADMIN_SETTINGS.md)  
+**Client access:** [docs/CLIENT_ACCESS.md](docs/CLIENT_ACCESS.md)  
 **GitHub integration branch:** `main` (commits here count on your contribution graph).
 
 ## Local dev
