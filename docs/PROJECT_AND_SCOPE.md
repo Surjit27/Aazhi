@@ -118,6 +118,7 @@ Start the Node API first (`backend/docker compose up` or `npm run dev` in `backe
 | **Feature flags** | [FEATURE_FLAGS.md](./FEATURE_FLAGS.md) |
 | **Personal settings** | [PERSONAL_SETTINGS.md](./PERSONAL_SETTINGS.md) |
 | **Two-factor auth** | [TWO_FACTOR.md](./TWO_FACTOR.md) |
+| **Admin settings** | [ADMIN_SETTINGS.md](./ADMIN_SETTINGS.md) |
 
 When system scope changes, update the matching sections in **all three** `PROJECT_AND_SCOPE.md` copies and bump the *Last updated* line below.
 
@@ -135,4 +136,4 @@ This does **not** modify global Git configuration.
 
 ---
 
-*Last updated: 2026-12-06 — keep in sync with sibling copies in `backend/docs/` and `Python-backend/docs/` when system scope changes.*
+*Last updated: 2026-12-07 — keep in sync with sibling copies in `backend/docs/` and `Python-backend/docs/` when system scope changes.*
