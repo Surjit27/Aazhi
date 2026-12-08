@@ -76,4 +76,8 @@ Restart Vite after changing `VITE_API_URL`—import.meta.env is fixed at dev ser
 
 Each hostname is a separate SPA instance—do not expect shared store between client and admin tabs.
 
-*Last updated: 2026-12-04*
+## `/forbidden` after navigation
+
+Client users hitting admin-only paths get redirected—check role and hostname before filing API bugs.
+
+*Last updated: 2026-12-08*
