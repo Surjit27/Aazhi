@@ -16,4 +16,6 @@ Quick manual pass after risky UI changes:
 
 - [ ] Admin **Settings → API** provider list loads
 
-*Last updated: 2026-12-07*
+- [ ] **client** `/deep/explorer` shell loads (graph may be empty without backend)
+
+*Last updated: 2026-12-09*
