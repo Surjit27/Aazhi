@@ -6,4 +6,6 @@ Admins edit flags under **Settings → Feature flags** (`navPath` or `key`). Aft
 
 Disabled flags hide routes in client nav but do not block deep links—add route guards if you need hard enforcement.
 
-*Last updated: 2026-12-05*
+Re-fetch flags after admin changes without requiring a full logout when using window focus handlers in dev.
+
+*Last updated: 2026-12-09*
