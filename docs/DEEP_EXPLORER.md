@@ -4,4 +4,6 @@ Routes under `/deep/*`: explorer, pager, scheduler, flow studio. Project-scoped 
 
 Backend graph APIs must be up before trees populate—see backend and Python indexing docs.
 
-*Last updated: 2026-12-09*
+Flow studio (`/deep/flow-studio`) is separate from per-backend workflow routes.
+
+*Last updated: 2026-12-10*
