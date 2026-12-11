@@ -18,4 +18,6 @@ Local dev uses **HTTP** hostnames. TLS termination belongs in production ingress
 
 Use one terminal tab per long-running service (Compose, uvicorn, Vite) so logs stay readable.
 
-*Last updated: 2026-12-02*
+Mock traffic may use additional ports—document per-backend in registry notes.
+
+*Last updated: 2026-12-11*
