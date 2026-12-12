@@ -4,4 +4,6 @@ Mock API tooling under client backends routes (`/backends/mocks`). Useful for wo
 
 Start from **registry** page after selecting an active backend context.
 
-*Last updated: 2026-12-11*
+Mocks can feed scheduler test jobs when hooks expect fixed responses.
+
+*Last updated: 2026-12-12*
