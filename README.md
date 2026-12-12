@@ -18,6 +18,7 @@ React + Vite UI for **Deepe**: multi-hostname portals (**home**, **client**, **a
 **Deep explorer:** [docs/DEEP_EXPLORER.md](docs/DEEP_EXPLORER.md)  
 **Workflow builder:** [docs/WORKFLOW_BUILDER.md](docs/WORKFLOW_BUILDER.md)  
 **Mock servers:** [docs/MOCK_SERVERS.md](docs/MOCK_SERVERS.md)  
+**Event scheduler:** [docs/EVENT_SCHEDULER.md](docs/EVENT_SCHEDULER.md)  
 **GitHub integration branch:** `main` (commits here count on your contribution graph).
 
 ## Local dev
