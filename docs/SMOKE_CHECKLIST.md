@@ -18,4 +18,6 @@ Quick manual pass after risky UI changes:
 
 - [ ] **client** `/deep/explorer` shell loads (graph may be empty without backend)
 
-*Last updated: 2026-12-09*
+- [ ] **jobs** / scheduler page loads schedules without table errors
+
+*Last updated: 2026-12-12*
