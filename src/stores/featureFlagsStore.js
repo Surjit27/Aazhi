@@ -1,5 +1,6 @@
 import { create } from 'zustand'
 import { apiFetch } from '../lib/api.js'
+import { normalizeFeatureFlagKey } from '../lib/featureFlagKey.js'
 import { getPortal, PORTAL } from '../lib/portal.js'
 
 export const useFeatureFlagsStore = create((set, get) => ({
@@ -31,7 +32,8 @@ export const useFeatureFlagsStore = create((set, get) => ({
     if (!loaded) return true
     if (path && byPath[path] !== undefined) return byPath[path]
     if (flagKey) {
-      const row = flags.find((f) => f.key === flagKey)
+      const want = normalizeFeatureFlagKey(flagKey)
+      const row = flags.find((f) => normalizeFeatureFlagKey(f.key) === want)
       if (row) return row.enabled
     }
     return true
