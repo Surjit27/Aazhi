@@ -1,3 +1,5 @@
+import { parseIsoDate } from './safeDate.js'
+
 export function formatDuration(ms) {
   if (ms == null) return '-'
   if (ms < 1000) return `${Math.round(ms)} ms`
@@ -5,11 +7,15 @@ export function formatDuration(ms) {
 }
 
 export function formatTime(iso) {
-  return new Date(iso).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' })
+  const d = parseIsoDate(iso)
+  if (!d) return '—'
+  return d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' })
 }
 
 export function formatDateTime(iso) {
-  return new Date(iso).toLocaleString([], {
+  const d = parseIsoDate(iso)
+  if (!d) return '—'
+  return d.toLocaleString([], {
     month: 'short',
     day: '2-digit',
     hour: '2-digit',
@@ -18,11 +24,15 @@ export function formatDateTime(iso) {
 }
 
 export function formatDay(iso) {
-  return new Date(iso).toLocaleDateString([], { weekday: 'short', month: 'short', day: 'numeric' })
+  const d = parseIsoDate(iso)
+  if (!d) return '—'
+  return d.toLocaleDateString([], { weekday: 'short', month: 'short', day: 'numeric' })
 }
 
 export function relativeTime(iso, now) {
-  const diff = Math.round((now - new Date(iso).getTime()) / 60000)
+  const d = parseIsoDate(iso)
+  if (!d) return '—'
+  const diff = Math.round((now - d.getTime()) / 60000)
   if (diff < 1) return 'just now'
   if (diff < 60) return `${diff} min ago`
   if (diff < 1440) return `${Math.round(diff / 60)} h ago`
