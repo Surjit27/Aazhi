@@ -24,7 +24,13 @@ export function sortRows(rows, accessors, sortKey, direction) {
   if (!sortKey || !direction || !accessors[sortKey]) return rows
   const accessor = accessors[sortKey]
   const mul = direction === 'asc' ? 1 : -1
-  return [...rows].sort((a, b) => mul * compareValues(accessor(a), accessor(b)))
+  return [...rows]
+    .map((row, index) => ({ row, index }))
+    .sort((a, b) => {
+      const cmp = mul * compareValues(accessor(a.row), accessor(b.row))
+      return cmp !== 0 ? cmp : a.index - b.index
+    })
+    .map(({ row }) => row)
 }
 
 export function nextSortDirection(currentKey, currentDirection, nextKey) {
