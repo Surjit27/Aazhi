@@ -82,6 +82,11 @@ export async function apiFetch(path, { method = 'GET', body, auth = true } = {})
   if (!res.ok) {
     const err = new Error(data?.error ?? res.statusText)
     err.status = res.status
+    err.data = data
+    if (res.status === 429) {
+      const retry = res.headers.get('Retry-After')
+      if (retry) err.retryAfter = retry
+    }
     throw err
   }
   return data

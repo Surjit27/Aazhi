@@ -1,4 +1,10 @@
+import { clampLimit } from './offsetPagination.js'
+
 export const PAGE_WINDOW_SIZE = 9
+
+export function pageSizeFromQuery(raw, def = 20) {
+  return clampLimit(raw, { def, max: 200 })
+}
 
 /**
  * Sliding window of page numbers (max 9) with the current page centered when possible.
