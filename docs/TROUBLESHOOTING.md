@@ -72,6 +72,10 @@ Admin APIs reject client-only fields when the surface header is wrong. Check `sr
 
 Restart Vite after changing `VITE_API_URL`—import.meta.env is fixed at dev server start.
 
+## Too many requests (429)
+
+If the API rate-limits login or public routes, wait for `retryAfterSeconds` on the thrown error or inspect the `Retry-After` response header. Do not hammer refresh in a loop.
+
 ## Zustand state looks stale across portals
 
 Each hostname is a separate SPA instance—do not expect shared store between client and admin tabs.
@@ -80,4 +84,4 @@ Each hostname is a separate SPA instance—do not expect shared store between cl
 
 Client users hitting admin-only paths get redirected—check role and hostname before filing API bugs.
 
-*Last updated: 2026-12-08*
+*Last updated: 2026-12-22*
