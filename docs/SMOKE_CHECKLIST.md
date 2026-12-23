@@ -20,4 +20,6 @@ Quick manual pass after risky UI changes:
 
 - [ ] **jobs** / scheduler page loads schedules without table errors
 
-*Last updated: 2026-12-12*
+- [ ] See [END_OF_YEAR_SMOKE.md](./END_OF_YEAR_SMOKE.md) before long downtime
+
+*Last updated: 2026-12-23*
