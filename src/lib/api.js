@@ -1,4 +1,5 @@
 import { getPortal, PORTAL } from './portal.js'
+import { parseRetryAfterSeconds } from './retryAfter.js'
 import { TOKEN_STORAGE_KEYS } from './tokenStorage.js'
 
 export function apiAppSurface() {
@@ -84,8 +85,7 @@ export async function apiFetch(path, { method = 'GET', body, auth = true } = {})
     err.status = res.status
     err.data = data
     if (res.status === 429) {
-      const retry = res.headers.get('Retry-After')
-      if (retry) err.retryAfter = retry
+      err.retryAfterSeconds = parseRetryAfterSeconds(res)
     }
     throw err
   }
