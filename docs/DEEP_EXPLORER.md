@@ -6,4 +6,6 @@ Backend graph APIs must be up before trees populate—see backend and Python ind
 
 Flow studio (`/deep/flow-studio`) is separate from per-backend workflow routes.
 
-*Last updated: 2026-12-10*
+Git-connected indexing is described in the Node doc `GITHUB_INDEX_FLOW.md` (backend repo).
+
+*Last updated: 2026-12-27*
