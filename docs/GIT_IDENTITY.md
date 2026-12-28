@@ -15,4 +15,6 @@ Before push: `gh auth status` — active account should be **Surjit27**, not off
 
 After `gh auth switch`, run `gh auth setup-git` so HTTPS push uses the same account.
 
-*Last updated: 2026-12-05*
+Use **`main`** as the integration branch so calendar contributions count on the default branch.
+
+*Last updated: 2026-12-28*
