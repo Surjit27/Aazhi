@@ -1,0 +1,8 @@
+# Documentation catch-up log
+
+Daily doc pass for days without commits. Cross-repo dates should stay aligned with sibling `docs/CATCHUP_LOG.md` files.
+
+
+## 2026-12-29
+
+- Pull **`main`** in all three clones; confirm [GIT_IDENTITY.md](./GIT_IDENTITY.md) local config before pushing UI fixes.
