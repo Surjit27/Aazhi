@@ -6,3 +6,7 @@ Daily doc pass for days without commits. Cross-repo dates should stay aligned wi
 ## 2026-12-29
 
 - Pull **`main`** in all three clones; confirm [GIT_IDENTITY.md](./GIT_IDENTITY.md) local config before pushing UI fixes.
+
+## 2026-12-30
+
+- Run `npm run build` after merging API type changes—catches portal regressions early.
