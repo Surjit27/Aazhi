@@ -10,3 +10,7 @@ Daily doc pass for days without commits. Cross-repo dates should stay aligned wi
 ## 2026-12-30
 
 - Run `npm run build` after merging API type changes—catches portal regressions early.
+
+## 2026-12-31
+
+- If you are not cutting code, run [END_OF_YEAR_SMOKE.md](./END_OF_YEAR_SMOKE.md) once on **client** and **admin** hostnames.
