@@ -24,6 +24,7 @@ React + Vite UI for **Deepe**: multi-hostname portals (**home**, **client**, **a
 **Holiday ops:** [docs/HOLIDAY_OPS.md](docs/HOLIDAY_OPS.md)  
 **Integration flow:** [docs/INTEGRATION_FLOW.md](docs/INTEGRATION_FLOW.md)  
 **January smoke:** [docs/JAN_SMOKE.md](docs/JAN_SMOKE.md)  
+**Catch-up log:** [docs/CATCHUP_LOG.md](docs/CATCHUP_LOG.md)  
 **GitHub integration branch:** `main` (commits here count on your contribution graph).
 
 ## Local dev
