@@ -18,3 +18,7 @@ Daily doc pass for days without commits. Cross-repo dates should stay aligned wi
 ## 2027-01-01
 
 - New year defaults: integration branch stays **`main`** on [Surjit27/Aazhi](https://github.com/Surjit27/Aazhi); update issue templates only when scope shifts.
+
+## 2027-01-02
+
+- Post-break pass: complete [JAN_SMOKE.md](./JAN_SMOKE.md); refresh [HOLIDAY_OPS.md](./HOLIDAY_OPS.md) if you need UI-only mode.
